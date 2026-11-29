@@ -1,0 +1,200 @@
+{
+  "title": "Visa threshold accuracy in top chargeback guides, 2026",
+  "url": "https://chargewarden.com/research/visa-threshold-accuracy-2026",
+  "read": "2026-11-28",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "ChargeWarden",
+  "note": "Aggregate counts only. The study does not publish page names or URLs.",
+  "method": {
+    "queries": [
+      "visa chargeback threshold",
+      "visa vamp threshold",
+      "visa dispute monitoring program",
+      "chargeback ratio limit visa",
+      "vamp 1.5%",
+      "visa fraud monitoring program threshold",
+      "mastercard excessive chargeback threshold",
+      "what is a good chargeback ratio",
+      "chargeback ratio visa mastercard",
+      "acceptable chargeback rate for merchants",
+      "visa acquirer monitoring program merchant threshold",
+      "how many chargebacks before visa fines",
+      "visa chargeback limit 2026",
+      "chargeback monitoring program thresholds"
+    ],
+    "resultsPerQuery": 8,
+    "uniquePages": 57,
+    "unreadable": 9,
+    "coded": 48
+  },
+  "codebook": [
+    {
+      "category": "Current line",
+      "rule": "VAMP Excessive at 1.5% from April 1, 2026 in the US, Canada, Europe and Asia Pacific, or 2.2% stated as the 2025 line with the April 2026 drop to 1.5%.",
+      "outOfDate": false
+    },
+    {
+      "category": "Retired program",
+      "rule": "A line from a program Visa has retired, presented as today's line: the VDMP or VFMP 0.9% and 100 disputes, the older 1% chargeback program, or the pre-2025 VAMP 1% and 750 disputes.",
+      "outOfDate": true
+    },
+    {
+      "category": "Dropped plan",
+      "rule": "0.9% as the VAMP merchant line for 2026, from Visa's earlier plan of 0.9% from January 2026. Visa's May 2025 fact sheet set 2.2% and then 1.5% instead.",
+      "outOfDate": true
+    },
+    {
+      "category": "2.2% as current",
+      "rule": "2.2% given as the line for the US, Canada, Europe or Asia Pacific after April 1, 2026, with no mention of the drop to 1.5%.",
+      "outOfDate": true
+    },
+    {
+      "category": "No Visa figure",
+      "rule": "No Visa merchant threshold at all, or only a separate program such as Visa's US-only 3-D Secure fraud program.",
+      "outOfDate": false
+    }
+  ],
+  "counts": {
+    "all": {
+      "key": "all",
+      "label": "All coded pages",
+      "pages": 48,
+      "withFigure": 35,
+      "current": 21,
+      "stale": 14,
+      "none": 13,
+      "byCode": {
+        "current": 21,
+        "retired": 8,
+        "abandoned": 5,
+        "stale22": 1,
+        "none": 13
+      }
+    },
+    "byPageType": [
+      {
+        "key": "vendor",
+        "label": "Vendor",
+        "pages": 21,
+        "withFigure": 16,
+        "current": 10,
+        "stale": 6,
+        "none": 5,
+        "byCode": {
+          "current": 10,
+          "retired": 2,
+          "abandoned": 3,
+          "stale22": 1,
+          "none": 5
+        }
+      },
+      {
+        "key": "processor",
+        "label": "Processor or payment platform",
+        "pages": 26,
+        "withFigure": 18,
+        "current": 10,
+        "stale": 8,
+        "none": 8,
+        "byCode": {
+          "current": 10,
+          "retired": 6,
+          "abandoned": 2,
+          "stale22": 0,
+          "none": 8
+        }
+      },
+      {
+        "key": "publisher",
+        "label": "Publisher",
+        "pages": 1,
+        "withFigure": 1,
+        "current": 1,
+        "stale": 0,
+        "none": 0,
+        "byCode": {
+          "current": 1,
+          "retired": 0,
+          "abandoned": 0,
+          "stale22": 0,
+          "none": 0
+        }
+      },
+      {
+        "key": "forum",
+        "label": "Forum",
+        "pages": 0,
+        "withFigure": 0,
+        "current": 0,
+        "stale": 0,
+        "none": 0,
+        "byCode": {
+          "current": 0,
+          "retired": 0,
+          "abandoned": 0,
+          "stale22": 0,
+          "none": 0
+        }
+      }
+    ],
+    "byDateShown": [
+      {
+        "key": "2026",
+        "label": "Dated 2026",
+        "pages": 19,
+        "withFigure": 18,
+        "current": 13,
+        "stale": 5,
+        "none": 1,
+        "byCode": {
+          "current": 13,
+          "retired": 1,
+          "abandoned": 3,
+          "stale22": 1,
+          "none": 1
+        }
+      },
+      {
+        "key": "older",
+        "label": "Dated before 2026",
+        "pages": 14,
+        "withFigure": 8,
+        "current": 0,
+        "stale": 8,
+        "none": 6,
+        "byCode": {
+          "current": 0,
+          "retired": 6,
+          "abandoned": 2,
+          "stale22": 0,
+          "none": 6
+        }
+      },
+      {
+        "key": "undated",
+        "label": "No date shown",
+        "pages": 15,
+        "withFigure": 9,
+        "current": 8,
+        "stale": 1,
+        "none": 6,
+        "byCode": {
+          "current": 8,
+          "retired": 1,
+          "abandoned": 0,
+          "stale22": 0,
+          "none": 6
+        }
+      }
+    ],
+    "mentionsVamp": {
+      "count": 30,
+      "of": 48
+    },
+    "mastercardEcm": {
+      "correct": 18,
+      "wrongOrIncomplete": 3,
+      "of": 21
+    }
+  }
+}

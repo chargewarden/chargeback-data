@@ -1,0 +1,205 @@
+table,period,category,count,denominator,value,unit
+year,2017-04-24/2017-12-31,All complaints,3536,,,
+year_sub_issue,2017-04-24/2017-12-31,Credit card company isn't resolving a dispute about a purchase on your statement,2438,3536,68.9,percent
+year_sub_issue,2017-04-24/2017-12-31,Card was charged for something you did not purchase with the card,997,3536,28.2,percent
+year_sub_issue,2017-04-24/2017-12-31,Overcharged for something you did purchase with the card,101,3536,2.9,percent
+year_company_response,2017-04-24/2017-12-31,Closed with explanation,2599,3536,73.5,percent
+year_company_response,2017-04-24/2017-12-31,Closed with monetary relief,723,3536,20.4,percent
+year_company_response,2017-04-24/2017-12-31,Closed with non-monetary relief,210,3536,5.9,percent
+year_company_response,2017-04-24/2017-12-31,In progress,0,3536,0,percent
+year_company_response,2017-04-24/2017-12-31,Untimely response,4,3536,0.1,percent
+year_timely_response,2017-04-24/2017-12-31,Timely response: yes,3520,3536,99.5,percent
+year,2018,All complaints,5877,,,
+year_sub_issue,2018,Credit card company isn't resolving a dispute about a purchase on your statement,4020,5877,68.4,percent
+year_sub_issue,2018,Card was charged for something you did not purchase with the card,1692,5877,28.8,percent
+year_sub_issue,2018,Overcharged for something you did purchase with the card,165,5877,2.8,percent
+year_company_response,2018,Closed with explanation,4086,5877,69.5,percent
+year_company_response,2018,Closed with monetary relief,1317,5877,22.4,percent
+year_company_response,2018,Closed with non-monetary relief,467,5877,7.9,percent
+year_company_response,2018,In progress,0,5877,0,percent
+year_company_response,2018,Untimely response,7,5877,0.1,percent
+year_timely_response,2018,Timely response: yes,5842,5877,99.4,percent
+year,2019,All complaints,6424,,,
+year_sub_issue,2019,Credit card company isn't resolving a dispute about a purchase on your statement,4333,6424,67.5,percent
+year_sub_issue,2019,Card was charged for something you did not purchase with the card,1907,6424,29.7,percent
+year_sub_issue,2019,Overcharged for something you did purchase with the card,184,6424,2.9,percent
+year_company_response,2019,Closed with explanation,4472,6424,69.6,percent
+year_company_response,2019,Closed with monetary relief,1566,6424,24.4,percent
+year_company_response,2019,Closed with non-monetary relief,385,6424,6,percent
+year_company_response,2019,In progress,0,6424,0,percent
+year_company_response,2019,Untimely response,1,6424,0,percent
+year_timely_response,2019,Timely response: yes,6392,6424,99.5,percent
+year,2020,All complaints,8670,,,
+year_sub_issue,2020,Credit card company isn't resolving a dispute about a purchase on your statement,6206,8670,71.6,percent
+year_sub_issue,2020,Card was charged for something you did not purchase with the card,2251,8670,26,percent
+year_sub_issue,2020,Overcharged for something you did purchase with the card,213,8670,2.5,percent
+year_company_response,2020,Closed with explanation,5870,8670,67.7,percent
+year_company_response,2020,Closed with monetary relief,2334,8670,26.9,percent
+year_company_response,2020,Closed with non-monetary relief,463,8670,5.3,percent
+year_company_response,2020,In progress,0,8670,0,percent
+year_company_response,2020,Untimely response,3,8670,0,percent
+year_timely_response,2020,Timely response: yes,8614,8670,99.4,percent
+year,2021,All complaints,8272,,,
+year_sub_issue,2021,Credit card company isn't resolving a dispute about a purchase on your statement,5723,8272,69.2,percent
+year_sub_issue,2021,Card was charged for something you did not purchase with the card,2354,8272,28.5,percent
+year_sub_issue,2021,Overcharged for something you did purchase with the card,195,8272,2.4,percent
+year_company_response,2021,Closed with explanation,5520,8272,66.7,percent
+year_company_response,2021,Closed with monetary relief,2288,8272,27.7,percent
+year_company_response,2021,Closed with non-monetary relief,460,8272,5.6,percent
+year_company_response,2021,In progress,0,8272,0,percent
+year_company_response,2021,Untimely response,4,8272,0,percent
+year_timely_response,2021,Timely response: yes,8114,8272,98.1,percent
+year,2022,All complaints,10262,,,
+year_sub_issue,2022,Credit card company isn't resolving a dispute about a purchase on your statement,6654,10262,64.8,percent
+year_sub_issue,2022,Card was charged for something you did not purchase with the card,3329,10262,32.4,percent
+year_sub_issue,2022,Overcharged for something you did purchase with the card,279,10262,2.7,percent
+year_company_response,2022,Closed with explanation,6495,10262,63.3,percent
+year_company_response,2022,Closed with monetary relief,3158,10262,30.8,percent
+year_company_response,2022,Closed with non-monetary relief,608,10262,5.9,percent
+year_company_response,2022,In progress,0,10262,0,percent
+year_company_response,2022,Untimely response,1,10262,0,percent
+year_timely_response,2022,Timely response: yes,10151,10262,98.9,percent
+year,2023,All complaints,12683,,,
+year_sub_issue,2023,Credit card company isn't resolving a dispute about a purchase on your statement,8679,12683,68.4,percent
+year_sub_issue,2023,Card was charged for something you did not purchase with the card,3577,12683,28.2,percent
+year_sub_issue,2023,Overcharged for something you did purchase with the card,427,12683,3.4,percent
+year_company_response,2023,Closed with explanation,7987,12683,63,percent
+year_company_response,2023,Closed with monetary relief,3773,12683,29.7,percent
+year_company_response,2023,Closed with non-monetary relief,920,12683,7.3,percent
+year_company_response,2023,In progress,0,12683,0,percent
+year_company_response,2023,Untimely response,3,12683,0,percent
+year_timely_response,2023,Timely response: yes,12636,12683,99.6,percent
+year,2024,All complaints,14595,,,
+year_sub_issue,2024,Credit card company isn't resolving a dispute about a purchase on your statement,10564,14595,72.4,percent
+year_sub_issue,2024,Card was charged for something you did not purchase with the card,3576,14595,24.5,percent
+year_sub_issue,2024,Overcharged for something you did purchase with the card,455,14595,3.1,percent
+year_company_response,2024,Closed with explanation,8794,14595,60.3,percent
+year_company_response,2024,Closed with monetary relief,4612,14595,31.6,percent
+year_company_response,2024,Closed with non-monetary relief,1185,14595,8.1,percent
+year_company_response,2024,In progress,0,14595,0,percent
+year_company_response,2024,Untimely response,4,14595,0,percent
+year_timely_response,2024,Timely response: yes,14552,14595,99.7,percent
+year,2025,All complaints,19810,,,
+year_sub_issue,2025,Credit card company isn't resolving a dispute about a purchase on your statement,14720,19810,74.3,percent
+year_sub_issue,2025,Card was charged for something you did not purchase with the card,4538,19810,22.9,percent
+year_sub_issue,2025,Overcharged for something you did purchase with the card,552,19810,2.8,percent
+year_company_response,2025,Closed with explanation,13200,19810,66.6,percent
+year_company_response,2025,Closed with monetary relief,5435,19810,27.4,percent
+year_company_response,2025,Closed with non-monetary relief,1159,19810,5.9,percent
+year_company_response,2025,In progress,0,19810,0,percent
+year_company_response,2025,Untimely response,16,19810,0.1,percent
+year_timely_response,2025,Timely response: yes,19689,19810,99.4,percent
+year,2026-01-01/2026-11-27,All complaints,30438,,,
+year_sub_issue,2026-01-01/2026-11-27,Credit card company isn't resolving a dispute about a purchase on your statement,24003,30438,78.9,percent
+year_sub_issue,2026-01-01/2026-11-27,Card was charged for something you did not purchase with the card,5753,30438,18.9,percent
+year_sub_issue,2026-01-01/2026-11-27,Overcharged for something you did purchase with the card,682,30438,2.2,percent
+year_company_response,2026-01-01/2026-11-27,Closed with explanation,20362,30438,66.9,percent
+year_company_response,2026-01-01/2026-11-27,Closed with monetary relief,7087,30438,23.3,percent
+year_company_response,2026-01-01/2026-11-27,Closed with non-monetary relief,973,30438,3.2,percent
+year_company_response,2026-01-01/2026-11-27,In progress,1976,30438,6.5,percent
+year_company_response,2026-01-01/2026-11-27,Untimely response,40,30438,0.1,percent
+year_timely_response,2026-01-01/2026-11-27,Timely response: yes,30123,30438,99,percent
+month,2025-01,All complaints,1479,,,
+month,2025-02,All complaints,1296,,,
+month,2025-03,All complaints,1349,,,
+month,2025-04,All complaints,1394,,,
+month,2025-05,All complaints,1545,,,
+month,2025-06,All complaints,1586,,,
+month,2025-07,All complaints,1802,,,
+month,2025-08,All complaints,1652,,,
+month,2025-09,All complaints,1743,,,
+month,2025-10,All complaints,1689,,,
+month,2025-11,All complaints,1823,,,
+month,2025-12,All complaints,2452,,,
+month,2026-01,All complaints,2939,,,
+month,2026-02,All complaints,2426,,,
+month,2026-03,All complaints,2838,,,
+month,2026-04,All complaints,2884,,,
+month,2026-05,All complaints,2681,,,
+month,2026-06,All complaints,2607,,,
+month,2026-07,All complaints,2696,,,
+month,2026-08,All complaints,2868,,,
+month,2026-09,All complaints,3039,,,
+month,2026-10,All complaints,3503,,,
+month,2026-11-01/2026-11-27,All complaints,1957,,,
+company_top10_2025,2025,"CITIBANK, N.A.",2926,19810,14.8,percent
+company_top10_2025,2026-01-01/2026-11-27,"CITIBANK, N.A.",4690,,,
+company_top10_2025,2025,CAPITAL ONE FINANCIAL CORPORATION,2173,19810,11,percent
+company_top10_2025,2026-01-01/2026-11-27,CAPITAL ONE FINANCIAL CORPORATION,4390,,,
+company_top10_2025,2025,JPMORGAN CHASE & CO.,1780,19810,9,percent
+company_top10_2025,2026-01-01/2026-11-27,JPMORGAN CHASE & CO.,2348,,,
+company_top10_2025,2025,"BANK OF AMERICA, NATIONAL ASSOCIATION",1623,19810,8.2,percent
+company_top10_2025,2026-01-01/2026-11-27,"BANK OF AMERICA, NATIONAL ASSOCIATION",2895,,,
+company_top10_2025,2025,SYNCHRONY FINANCIAL,1453,19810,7.3,percent
+company_top10_2025,2026-01-01/2026-11-27,SYNCHRONY FINANCIAL,2371,,,
+company_top10_2025,2025,AMERICAN EXPRESS COMPANY,1270,19810,6.4,percent
+company_top10_2025,2026-01-01/2026-11-27,AMERICAN EXPRESS COMPANY,2021,,,
+company_top10_2025,2025,GOLDMAN SACHS BANK USA,1219,19810,6.2,percent
+company_top10_2025,2026-01-01/2026-11-27,GOLDMAN SACHS BANK USA,2023,,,
+company_top10_2025,2025,DISCOVER BANK,1041,19810,5.3,percent
+company_top10_2025,2026-01-01/2026-11-27,DISCOVER BANK,403,,,
+company_top10_2025,2025,WELLS FARGO & COMPANY,960,19810,4.8,percent
+company_top10_2025,2026-01-01/2026-11-27,WELLS FARGO & COMPANY,1298,,,
+company_top10_2025,2025,BARCLAYS BANK DELAWARE,757,19810,3.8,percent
+company_top10_2025,2026-01-01/2026-11-27,BARCLAYS BANK DELAWARE,987,,,
+state_per_capita_2025,2025,District of Columbia,76,693645,10.96,"per 100,000 residents"
+state_per_capita_2025,2025,Nevada,325,3282188,9.9,"per 100,000 residents"
+state_per_capita_2025,2025,New York,1802,20002427,9.01,"per 100,000 residents"
+state_per_capita_2025,2025,New Jersey,854,9548215,8.94,"per 100,000 residents"
+state_per_capita_2025,2025,Florida,1966,23462518,8.38,"per 100,000 residents"
+state_per_capita_2025,2025,California,3223,39355309,8.19,"per 100,000 residents"
+state_per_capita_2025,2025,Delaware,76,1059952,7.17,"per 100,000 residents"
+state_per_capita_2025,2025,Connecticut,263,3688496,7.13,"per 100,000 residents"
+state_per_capita_2025,2025,Rhode Island,75,1114521,6.73,"per 100,000 residents"
+state_per_capita_2025,2025,Maryland,417,6265347,6.66,"per 100,000 residents"
+state_per_capita_2025,2025,Virginia,574,8880107,6.46,"per 100,000 residents"
+state_per_capita_2025,2025,Illinois,819,12719141,6.44,"per 100,000 residents"
+state_per_capita_2025,2025,New Hampshire,91,1415342,6.43,"per 100,000 residents"
+state_per_capita_2025,2025,Georgia,701,11302748,6.2,"per 100,000 residents"
+state_per_capita_2025,2025,Massachusetts,431,7154084,6.02,"per 100,000 residents"
+state_per_capita_2025,2025,Washington,459,8001020,5.74,"per 100,000 residents"
+state_per_capita_2025,2025,Colorado,334,6012561,5.56,"per 100,000 residents"
+state_per_capita_2025,2025,North Carolina,596,11197968,5.32,"per 100,000 residents"
+state_per_capita_2025,2025,Arizona,381,7623818,5,"per 100,000 residents"
+state_per_capita_2025,2025,Texas,1580,31709821,4.98,"per 100,000 residents"
+state_per_capita_2025,2025,Oregon,205,4273586,4.8,"per 100,000 residents"
+state_per_capita_2025,2025,Hawaii,65,1432820,4.54,"per 100,000 residents"
+state_per_capita_2025,2025,Pennsylvania,592,13059432,4.53,"per 100,000 residents"
+state_per_capita_2025,2025,Michigan,424,10127884,4.19,"per 100,000 residents"
+state_per_capita_2025,2025,Utah,145,3538904,4.1,"per 100,000 residents"
+state_per_capita_2025,2025,Ohio,486,11900510,4.08,"per 100,000 residents"
+state_per_capita_2025,2025,Maine,57,1414874,4.03,"per 100,000 residents"
+state_per_capita_2025,2025,Tennessee,293,7315076,4.01,"per 100,000 residents"
+state_per_capita_2025,2025,Minnesota,231,5830405,3.96,"per 100,000 residents"
+state_per_capita_2025,2025,South Carolina,217,5570274,3.9,"per 100,000 residents"
+state_per_capita_2025,2025,Missouri,244,6270541,3.89,"per 100,000 residents"
+state_per_capita_2025,2025,New Mexico,79,2125498,3.72,"per 100,000 residents"
+state_per_capita_2025,2025,Alabama,190,5193088,3.66,"per 100,000 residents"
+state_per_capita_2025,2025,Indiana,244,6973333,3.5,"per 100,000 residents"
+state_per_capita_2025,2025,Alaska,25,737270,3.39,"per 100,000 residents"
+state_per_capita_2025,2025,Wisconsin,195,5972787,3.26,"per 100,000 residents"
+state_per_capita_2025,2025,Idaho,66,2029733,3.25,"per 100,000 residents"
+state_per_capita_2025,2025,Kansas,91,2977220,3.06,"per 100,000 residents"
+state_per_capita_2025,2025,Louisiana,135,4618189,2.92,"per 100,000 residents"
+state_per_capita_2025,2025,South Dakota,26,935094,2.78,"per 100,000 residents"
+state_per_capita_2025,2025,Mississippi,81,2954160,2.74,"per 100,000 residents"
+state_per_capita_2025,2025,Montana,31,1144694,2.71,"per 100,000 residents"
+state_per_capita_2025,2025,Kentucky,124,4606864,2.69,"per 100,000 residents"
+state_per_capita_2025,2025,Vermont,17,644663,2.64,"per 100,000 residents"
+state_per_capita_2025,2025,Iowa,85,3238387,2.62,"per 100,000 residents"
+state_per_capita_2025,2025,Oklahoma,105,4123288,2.55,"per 100,000 residents"
+state_per_capita_2025,2025,Wyoming,14,588753,2.38,"per 100,000 residents"
+state_per_capita_2025,2025,Nebraska,47,2018006,2.33,"per 100,000 residents"
+state_per_capita_2025,2025,West Virginia,38,1766147,2.15,"per 100,000 residents"
+state_per_capita_2025,2025,Arkansas,64,3114791,2.05,"per 100,000 residents"
+state_per_capita_2025,2025,North Dakota,15,799358,1.88,"per 100,000 residents"
+prepaid_year,2017-04-24/2017-12-31,Problem with a purchase or transfer,320,,,
+prepaid_year,2018,Problem with a purchase or transfer,485,,,
+prepaid_year,2019,Problem with a purchase or transfer,700,,,
+prepaid_year,2020,Problem with a purchase or transfer,1291,,,
+prepaid_year,2021,Problem with a purchase or transfer,1326,,,
+prepaid_year,2022,Problem with a purchase or transfer,1207,,,
+prepaid_year,2023,Problem with a purchase or transfer,1469,,,
+prepaid_year,2024,Problem with a purchase or transfer,1560,,,
+prepaid_year,2025,Problem with a purchase or transfer,1832,,,
+prepaid_year,2026-01-01/2026-11-27,Problem with a purchase or transfer,2244,,,

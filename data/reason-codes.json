@@ -1,0 +1,2657 @@
+{
+  "name": "ChargeWarden chargeback reason code crosswalk",
+  "description": "Every Visa, Mastercard, American Express and Discover chargeback reason code in one list, with its reason family, Stripe's dispute reason, older and alternate formats, and the filing time limit where a source confirms it.",
+  "url": "https://chargewarden.com/tools/reason-code-crosswalk",
+  "publisher": "ChargeWarden",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "checked": "2026-11-28",
+  "cite": "ChargeWarden, \"Chargeback reason code crosswalk\", checked 2026-11-28, https://chargewarden.com/tools/reason-code-crosswalk",
+  "families": [
+    {
+      "id": "fraud",
+      "name": "Fraud",
+      "claim": "The cardholder says they did not make or recognize the purchase"
+    },
+    {
+      "id": "not-received",
+      "name": "Not received",
+      "claim": "The goods or the service never arrived"
+    },
+    {
+      "id": "not-as-described",
+      "name": "Not as described",
+      "claim": "It arrived damaged, defective, fake or not as sold"
+    },
+    {
+      "id": "cancelled",
+      "name": "Cancelled or recurring",
+      "claim": "The customer cancelled a subscription and was billed again"
+    },
+    {
+      "id": "credit",
+      "name": "Credit not processed",
+      "claim": "The customer returned or cancelled and is still owed a refund"
+    },
+    {
+      "id": "processing",
+      "name": "Duplicate and processing errors",
+      "claim": "Charged twice, paid another way, the wrong amount, or sent wrongly"
+    },
+    {
+      "id": "authorization",
+      "name": "Authorization",
+      "claim": "The payment was not approved the way the network requires"
+    },
+    {
+      "id": "other",
+      "name": "Other disputes and programs",
+      "claim": "Unanswered inquiries, rentals, installments and chargeback programs"
+    }
+  ],
+  "codes": [
+    {
+      "id": "visa-10-1",
+      "network": "visa",
+      "code": "10.1",
+      "name": "EMV Liability Shift Counterfeit Fraud",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud (10)",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [
+        "62"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/10-1"
+    },
+    {
+      "id": "visa-10-2",
+      "network": "visa",
+      "code": "10.2",
+      "name": "EMV Liability Shift Non-Counterfeit Fraud",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud (10)",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/10-2"
+    },
+    {
+      "id": "visa-10-3",
+      "network": "visa",
+      "code": "10.3",
+      "name": "Other Fraud: Card-Present Environment",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud (10)",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [
+        "81"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/10-3"
+    },
+    {
+      "id": "visa-10-4",
+      "network": "visa",
+      "code": "10.4",
+      "name": "Other Fraud: Card-Absent Environment",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud (10)",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [
+        "83"
+      ],
+      "other_formats": [
+        "1040",
+        "104"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/10-4"
+    },
+    {
+      "id": "visa-10-5",
+      "network": "visa",
+      "code": "10.5",
+      "name": "Visa Monitoring Programs",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud (10)",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [
+        "93"
+      ],
+      "other_formats": [
+        "1050"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the Visa monitoring program report",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "report"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/10-5"
+    },
+    {
+      "id": "visa-11-1",
+      "network": "visa",
+      "code": "11.1",
+      "name": "Card Recovery Bulletin",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization (11)",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": "general",
+      "older_codes": [
+        "70"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "75 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 75,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/11-1"
+    },
+    {
+      "id": "visa-11-2",
+      "network": "visa",
+      "code": "11.2",
+      "name": "Declined Authorization",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization (11)",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": "general",
+      "older_codes": [
+        "71"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "75 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 75,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/11-2"
+    },
+    {
+      "id": "visa-11-3",
+      "network": "visa",
+      "code": "11.3",
+      "name": "No Authorization / Late Presentment",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization (11)",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": "general",
+      "older_codes": [
+        "72",
+        "74"
+      ],
+      "other_formats": [
+        "1130"
+      ],
+      "status": "current",
+      "time_limit": "75 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 75,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/11-3"
+    },
+    {
+      "id": "visa-12-1",
+      "network": "visa",
+      "code": "12.1",
+      "name": "Late Presentment",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors (12)",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [
+        "74"
+      ],
+      "other_formats": [],
+      "status": "retired",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/visa/12-1"
+    },
+    {
+      "id": "visa-12-2",
+      "network": "visa",
+      "code": "12.2",
+      "name": "Incorrect Transaction Code",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors (12)",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [
+        "76"
+      ],
+      "other_formats": [
+        "1220"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/12-2"
+    },
+    {
+      "id": "visa-12-3",
+      "network": "visa",
+      "code": "12.3",
+      "name": "Incorrect Currency",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors (12)",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [
+        "76"
+      ],
+      "other_formats": [
+        "1230"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/12-3"
+    },
+    {
+      "id": "visa-12-4",
+      "network": "visa",
+      "code": "12.4",
+      "name": "Incorrect Account Number",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors (12)",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [
+        "77"
+      ],
+      "other_formats": [
+        "1240"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/12-4"
+    },
+    {
+      "id": "visa-12-5",
+      "network": "visa",
+      "code": "12.5",
+      "name": "Incorrect Amount",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors (12)",
+      "chargewarden_label": "Incorrect amount",
+      "stripe_reason": "general",
+      "older_codes": [
+        "78"
+      ],
+      "other_formats": [
+        "1250"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/12-5"
+    },
+    {
+      "id": "visa-12-6-1",
+      "network": "visa",
+      "code": "12.6.1",
+      "name": "Duplicate Processing",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors (12)",
+      "chargewarden_label": "Duplicate",
+      "stripe_reason": "duplicate",
+      "older_codes": [
+        "82",
+        "12.6"
+      ],
+      "other_formats": [
+        "1261",
+        "1260",
+        "126"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/12-6-1"
+    },
+    {
+      "id": "visa-12-6-2",
+      "network": "visa",
+      "code": "12.6.2",
+      "name": "Paid by Other Means",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors (12)",
+      "chargewarden_label": "Incorrect amount",
+      "stripe_reason": "duplicate",
+      "older_codes": [
+        "86",
+        "12.6"
+      ],
+      "other_formats": [
+        "1262",
+        "1260"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/12-6-2"
+    },
+    {
+      "id": "visa-12-7",
+      "network": "visa",
+      "code": "12.7",
+      "name": "Invalid Data",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors (12)",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [
+        "1270"
+      ],
+      "status": "current",
+      "time_limit": "75 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 75,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/12-7"
+    },
+    {
+      "id": "visa-13-1",
+      "network": "visa",
+      "code": "13.1",
+      "name": "Merchandise/Services Not Received",
+      "family": "not-received",
+      "family_name": "Not received",
+      "also_in": [],
+      "network_group": "Consumer disputes (13)",
+      "chargewarden_label": "Product not received",
+      "stripe_reason": "product_not_received",
+      "older_codes": [
+        "30"
+      ],
+      "other_formats": [
+        "1310",
+        "131"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction, or 120 days from the delivery or service date (at most 540 days after the transaction)",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        },
+        {
+          "days": 120,
+          "from": "delivery",
+          "max": 540
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/13-1"
+    },
+    {
+      "id": "visa-13-2",
+      "network": "visa",
+      "code": "13.2",
+      "name": "Cancelled Recurring Transaction",
+      "family": "cancelled",
+      "family_name": "Cancelled or recurring",
+      "also_in": [],
+      "network_group": "Consumer disputes (13)",
+      "chargewarden_label": "Subscription canceled",
+      "stripe_reason": "subscription_canceled",
+      "older_codes": [
+        "41"
+      ],
+      "other_formats": [
+        "1320"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/13-2"
+    },
+    {
+      "id": "visa-13-3",
+      "network": "visa",
+      "code": "13.3",
+      "name": "Not as Described or Defective Merchandise/Services",
+      "family": "not-as-described",
+      "family_name": "Not as described",
+      "also_in": [],
+      "network_group": "Consumer disputes (13)",
+      "chargewarden_label": "Product unacceptable",
+      "stripe_reason": "product_unacceptable",
+      "older_codes": [
+        "53"
+      ],
+      "other_formats": [
+        "1330"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction, or 120 days from the delivery or service date (at most 540 days after the transaction)",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        },
+        {
+          "days": 120,
+          "from": "delivery",
+          "max": 540
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/13-3"
+    },
+    {
+      "id": "visa-13-4",
+      "network": "visa",
+      "code": "13.4",
+      "name": "Counterfeit Merchandise",
+      "family": "not-as-described",
+      "family_name": "Not as described",
+      "also_in": [],
+      "network_group": "Consumer disputes (13)",
+      "chargewarden_label": "Product unacceptable",
+      "stripe_reason": "product_unacceptable",
+      "older_codes": [],
+      "other_formats": [
+        "1340"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction, or 120 days from the delivery or service date (at most 540 days after the transaction)",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        },
+        {
+          "days": 120,
+          "from": "delivery",
+          "max": 540
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/13-4"
+    },
+    {
+      "id": "visa-13-5",
+      "network": "visa",
+      "code": "13.5",
+      "name": "Misrepresentation",
+      "family": "not-as-described",
+      "family_name": "Not as described",
+      "also_in": [],
+      "network_group": "Consumer disputes (13)",
+      "chargewarden_label": "Product unacceptable",
+      "stripe_reason": "product_unacceptable",
+      "older_codes": [],
+      "other_formats": [
+        "1350"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction, or 120 days from the delivery or service date (at most 540 days after the transaction)",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        },
+        {
+          "days": 120,
+          "from": "delivery",
+          "max": 540
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/13-5"
+    },
+    {
+      "id": "visa-13-6",
+      "network": "visa",
+      "code": "13.6",
+      "name": "Credit Not Processed",
+      "family": "credit",
+      "family_name": "Credit not processed",
+      "also_in": [],
+      "network_group": "Consumer disputes (13)",
+      "chargewarden_label": "Credit not processed",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [
+        "85"
+      ],
+      "other_formats": [
+        "1360",
+        "136"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the date on the refund receipt (at most 540 days after the transaction)",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "credit",
+          "max": 540
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/13-6"
+    },
+    {
+      "id": "visa-13-7",
+      "network": "visa",
+      "code": "13.7",
+      "name": "Cancelled Merchandise/Services",
+      "family": "credit",
+      "family_name": "Credit not processed",
+      "also_in": [],
+      "network_group": "Consumer disputes (13)",
+      "chargewarden_label": "Credit not processed",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [],
+      "other_formats": [
+        "1370"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction, or 120 days from the delivery or service date (at most 540 days after the transaction)",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        },
+        {
+          "days": 120,
+          "from": "delivery",
+          "max": 540
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/13-7"
+    },
+    {
+      "id": "visa-13-8",
+      "network": "visa",
+      "code": "13.8",
+      "name": "Original Credit Transaction Not Accepted",
+      "family": "credit",
+      "family_name": "Credit not processed",
+      "also_in": [],
+      "network_group": "Consumer disputes (13)",
+      "chargewarden_label": "Credit not processed",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/13-8"
+    },
+    {
+      "id": "visa-13-9",
+      "network": "visa",
+      "code": "13.9",
+      "name": "Non-Receipt of Cash at an ATM",
+      "family": "not-received",
+      "family_name": "Not received",
+      "also_in": [],
+      "network_group": "Consumer disputes (13)",
+      "chargewarden_label": "Product not received",
+      "stripe_reason": "product_not_received",
+      "older_codes": [
+        "90"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/visa/13-9"
+    },
+    {
+      "id": "mastercard-4807",
+      "network": "mastercard",
+      "code": "4807",
+      "name": "Warning Bulletin File",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [
+        "07"
+      ],
+      "status": "older",
+      "time_limit": "90 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 90,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4807"
+    },
+    {
+      "id": "mastercard-4808",
+      "network": "mastercard",
+      "code": "4808",
+      "name": "Authorization-Related Chargeback",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [
+        "08"
+      ],
+      "status": "current",
+      "time_limit": "90 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 90,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4808"
+    },
+    {
+      "id": "mastercard-4812",
+      "network": "mastercard",
+      "code": "4812",
+      "name": "Account Number Not on File",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [
+        "12"
+      ],
+      "status": "older",
+      "time_limit": "90 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 90,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4812"
+    },
+    {
+      "id": "mastercard-4831",
+      "network": "mastercard",
+      "code": "4831",
+      "name": "Transaction Amount Differs",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Point-of-interaction errors",
+      "chargewarden_label": "Incorrect amount",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [
+        "31"
+      ],
+      "status": "older",
+      "time_limit": "90 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 90,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4831"
+    },
+    {
+      "id": "mastercard-4834",
+      "network": "mastercard",
+      "code": "4834",
+      "name": "Point-of-Interaction Error",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Point-of-interaction errors",
+      "chargewarden_label": "Duplicate",
+      "stripe_reason": "duplicate",
+      "older_codes": [],
+      "other_formats": [
+        "34"
+      ],
+      "status": "current",
+      "time_limit": "90 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 90,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4834"
+    },
+    {
+      "id": "mastercard-4837",
+      "network": "mastercard",
+      "code": "4837",
+      "name": "No Cardholder Authorization",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [
+        "37"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4837"
+    },
+    {
+      "id": "mastercard-4840",
+      "network": "mastercard",
+      "code": "4840",
+      "name": "Fraudulent Processing of Transactions",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "older",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4840"
+    },
+    {
+      "id": "mastercard-4841",
+      "network": "mastercard",
+      "code": "4841",
+      "name": "Cancelled Recurring or Digital Goods Transactions",
+      "family": "cancelled",
+      "family_name": "Cancelled or recurring",
+      "also_in": [],
+      "network_group": "Cardholder disputes",
+      "chargewarden_label": "Subscription canceled",
+      "stripe_reason": "subscription_canceled",
+      "older_codes": [],
+      "other_formats": [
+        "41"
+      ],
+      "status": "older",
+      "time_limit": "120 days from the transaction, or 120 days from the delivery or service date (at most 540 days after the transaction), or 120 days from the date on the refund receipt",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        },
+        {
+          "days": 120,
+          "from": "delivery",
+          "max": 540
+        },
+        {
+          "days": 120,
+          "from": "credit"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4841"
+    },
+    {
+      "id": "mastercard-4842",
+      "network": "mastercard",
+      "code": "4842",
+      "name": "Late Presentment",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Point-of-interaction errors",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "retired",
+      "time_limit": "90 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 90,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4842"
+    },
+    {
+      "id": "mastercard-4846",
+      "network": "mastercard",
+      "code": "4846",
+      "name": "Correct Transaction Currency Code Not Provided",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Point-of-interaction errors",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [
+        "46"
+      ],
+      "status": "older",
+      "time_limit": "90 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 90,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4846"
+    },
+    {
+      "id": "mastercard-4849",
+      "network": "mastercard",
+      "code": "4849",
+      "name": "Questionable Merchant Activity",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [
+        "49"
+      ],
+      "status": "older",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4849"
+    },
+    {
+      "id": "mastercard-4850",
+      "network": "mastercard",
+      "code": "4850",
+      "name": "Installment Billing Dispute",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Point-of-interaction errors",
+      "chargewarden_label": "General",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4850"
+    },
+    {
+      "id": "mastercard-4853",
+      "network": "mastercard",
+      "code": "4853",
+      "name": "Cardholder Dispute",
+      "family": "not-as-described",
+      "family_name": "Not as described",
+      "also_in": [
+        "not-received",
+        "cancelled",
+        "credit"
+      ],
+      "network_group": "Cardholder disputes",
+      "chargewarden_label": "General",
+      "stripe_reason": "product_unacceptable",
+      "older_codes": [],
+      "other_formats": [
+        "53"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction, or 120 days from the delivery or service date (at most 540 days after the transaction)",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        },
+        {
+          "days": 120,
+          "from": "delivery",
+          "max": 540
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4853"
+    },
+    {
+      "id": "mastercard-4854",
+      "network": "mastercard",
+      "code": "4854",
+      "name": "Cardholder Dispute: Not Elsewhere Classified (US Only)",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Cardholder disputes",
+      "chargewarden_label": "General",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [
+        "54"
+      ],
+      "status": "older",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4854"
+    },
+    {
+      "id": "mastercard-4855",
+      "network": "mastercard",
+      "code": "4855",
+      "name": "Goods or Services Not Provided",
+      "family": "not-received",
+      "family_name": "Not received",
+      "also_in": [],
+      "network_group": "Cardholder disputes",
+      "chargewarden_label": "Product not received",
+      "stripe_reason": "product_not_received",
+      "older_codes": [],
+      "other_formats": [
+        "55"
+      ],
+      "status": "older",
+      "time_limit": "120 days from the transaction, or 120 days from the delivery or service date (at most 540 days after the transaction), or 120 days from the date on the refund receipt",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        },
+        {
+          "days": 120,
+          "from": "delivery",
+          "max": 540
+        },
+        {
+          "days": 120,
+          "from": "credit"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4855"
+    },
+    {
+      "id": "mastercard-4859",
+      "network": "mastercard",
+      "code": "4859",
+      "name": "Addendum, No-Show, or ATM Dispute",
+      "family": "not-received",
+      "family_name": "Not received",
+      "also_in": [],
+      "network_group": "Cardholder disputes",
+      "chargewarden_label": "Service not provided",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [
+        "59"
+      ],
+      "status": "older",
+      "time_limit": "120 days from the transaction, or 120 days from the delivery or service date (at most 540 days after the transaction), or 120 days from the date on the refund receipt",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        },
+        {
+          "days": 120,
+          "from": "delivery",
+          "max": 540
+        },
+        {
+          "days": 120,
+          "from": "credit"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4859"
+    },
+    {
+      "id": "mastercard-4860",
+      "network": "mastercard",
+      "code": "4860",
+      "name": "Credit Not Processed",
+      "family": "credit",
+      "family_name": "Credit not processed",
+      "also_in": [],
+      "network_group": "Cardholder disputes",
+      "chargewarden_label": "Credit not processed",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [],
+      "other_formats": [
+        "60"
+      ],
+      "status": "older",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4860"
+    },
+    {
+      "id": "mastercard-4863",
+      "network": "mastercard",
+      "code": "4863",
+      "name": "Cardholder Does Not Recognize: Potential Fraud",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Unrecognized",
+      "stripe_reason": "unrecognized",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "older",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4863"
+    },
+    {
+      "id": "mastercard-4870",
+      "network": "mastercard",
+      "code": "4870",
+      "name": "Chip Liability Shift",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [
+        "70"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4870"
+    },
+    {
+      "id": "mastercard-4871",
+      "network": "mastercard",
+      "code": "4871",
+      "name": "Chip/PIN Liability Shift",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [
+        "71"
+      ],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/13_Elavon_Chargeback-Hub-MasterCard-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4871"
+    },
+    {
+      "id": "mastercard-4999",
+      "network": "mastercard",
+      "code": "4999",
+      "name": "Domestic Chargeback Dispute (Europe Only)",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Point-of-interaction errors",
+      "chargewarden_label": "General",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/mastercard/4999"
+    },
+    {
+      "id": "amex-a01",
+      "network": "amex",
+      "code": "A01",
+      "name": "Charge Amount Exceeds Authorization Amount",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/a01"
+    },
+    {
+      "id": "amex-a02",
+      "network": "amex",
+      "code": "A02",
+      "name": "No Valid Authorization",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/a02"
+    },
+    {
+      "id": "amex-a08",
+      "network": "amex",
+      "code": "A08",
+      "name": "Authorization Approval Expired",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/a08"
+    },
+    {
+      "id": "amex-c02",
+      "network": "amex",
+      "code": "C02",
+      "name": "Credit Not Processed",
+      "family": "credit",
+      "family_name": "Credit not processed",
+      "also_in": [],
+      "network_group": "Card member disputes",
+      "chargewarden_label": "Credit not processed",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/c02"
+    },
+    {
+      "id": "amex-c04",
+      "network": "amex",
+      "code": "C04",
+      "name": "Goods/Services Returned or Refused",
+      "family": "credit",
+      "family_name": "Credit not processed",
+      "also_in": [],
+      "network_group": "Card member disputes",
+      "chargewarden_label": "Credit not processed",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/c04"
+    },
+    {
+      "id": "amex-c05",
+      "network": "amex",
+      "code": "C05",
+      "name": "Goods/Services Cancelled",
+      "family": "credit",
+      "family_name": "Credit not processed",
+      "also_in": [],
+      "network_group": "Card member disputes",
+      "chargewarden_label": "Credit not processed",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/c05"
+    },
+    {
+      "id": "amex-c08",
+      "network": "amex",
+      "code": "C08",
+      "name": "Goods/Services Not Received or Only Partially Received",
+      "family": "not-received",
+      "family_name": "Not received",
+      "also_in": [],
+      "network_group": "Card member disputes",
+      "chargewarden_label": "Product not received",
+      "stripe_reason": "product_not_received",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/c08"
+    },
+    {
+      "id": "amex-c14",
+      "network": "amex",
+      "code": "C14",
+      "name": "Paid by Other Means",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Card member disputes",
+      "chargewarden_label": "Incorrect amount",
+      "stripe_reason": "duplicate",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/c14"
+    },
+    {
+      "id": "amex-c18",
+      "network": "amex",
+      "code": "C18",
+      "name": "\"No Show\" or CARDeposit Cancelled",
+      "family": "credit",
+      "family_name": "Credit not processed",
+      "also_in": [],
+      "network_group": "Card member disputes",
+      "chargewarden_label": "Credit not processed",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/c18"
+    },
+    {
+      "id": "amex-c28",
+      "network": "amex",
+      "code": "C28",
+      "name": "Cancelled Recurring Billing",
+      "family": "cancelled",
+      "family_name": "Cancelled or recurring",
+      "also_in": [],
+      "network_group": "Card member disputes",
+      "chargewarden_label": "Subscription canceled",
+      "stripe_reason": "subscription_canceled",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/c28"
+    },
+    {
+      "id": "amex-c31",
+      "network": "amex",
+      "code": "C31",
+      "name": "Goods/Services Not as Described",
+      "family": "not-as-described",
+      "family_name": "Not as described",
+      "also_in": [],
+      "network_group": "Card member disputes",
+      "chargewarden_label": "Product unacceptable",
+      "stripe_reason": "product_unacceptable",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/c31"
+    },
+    {
+      "id": "amex-c32",
+      "network": "amex",
+      "code": "C32",
+      "name": "Goods/Services Damaged or Defective",
+      "family": "not-as-described",
+      "family_name": "Not as described",
+      "also_in": [],
+      "network_group": "Card member disputes",
+      "chargewarden_label": "Product unacceptable",
+      "stripe_reason": "product_unacceptable",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/c32"
+    },
+    {
+      "id": "amex-f10",
+      "network": "amex",
+      "code": "F10",
+      "name": "Missing Imprint",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/f10"
+    },
+    {
+      "id": "amex-f14",
+      "network": "amex",
+      "code": "F14",
+      "name": "Multiple ROCs",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/f14"
+    },
+    {
+      "id": "amex-f24",
+      "network": "amex",
+      "code": "F24",
+      "name": "No Card Member Authorization",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/f24"
+    },
+    {
+      "id": "amex-f29",
+      "network": "amex",
+      "code": "F29",
+      "name": "Card Not Present",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/f29"
+    },
+    {
+      "id": "amex-f30",
+      "network": "amex",
+      "code": "F30",
+      "name": "EMV Counterfeit",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/f30"
+    },
+    {
+      "id": "amex-f31",
+      "network": "amex",
+      "code": "F31",
+      "name": "EMV Lost/Stolen/Non-Received",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/f31"
+    },
+    {
+      "id": "amex-fr2",
+      "network": "amex",
+      "code": "FR2",
+      "name": "Fraud Full Recourse Program",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Chargeback programs",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://uat5.elavon.co.uk/content/dam/elavon/en-gb/v2/documents/resource-center/chargebacks/17_Elavon_Chargeback-Hub-Chargeback-Hub-AMEX-Reason-Codes_V03.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/fr2"
+    },
+    {
+      "id": "amex-fr4",
+      "network": "amex",
+      "code": "FR4",
+      "name": "Immediate Chargeback Program",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Chargeback programs",
+      "chargewarden_label": "General",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/amex/fr4"
+    },
+    {
+      "id": "amex-fr6",
+      "network": "amex",
+      "code": "FR6",
+      "name": "Partial Immediate Chargeback Program",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Chargeback programs",
+      "chargewarden_label": "General",
+      "stripe_reason": "fraudulent",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/amex/fr6"
+    },
+    {
+      "id": "amex-m01",
+      "network": "amex",
+      "code": "M01",
+      "name": "Chargeback Authorization",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Inquiries and other cases",
+      "chargewarden_label": "General",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/amex/m01"
+    },
+    {
+      "id": "amex-m10",
+      "network": "amex",
+      "code": "M10",
+      "name": "Vehicle Rental: Capital Damages",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Inquiries and other cases",
+      "chargewarden_label": "General",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/amex/m10"
+    },
+    {
+      "id": "amex-m49",
+      "network": "amex",
+      "code": "M49",
+      "name": "Vehicle Rental: Theft or Loss of Use",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Inquiries and other cases",
+      "chargewarden_label": "General",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/amex/m49"
+    },
+    {
+      "id": "amex-p01",
+      "network": "amex",
+      "code": "P01",
+      "name": "Unassigned Card Number",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/p01"
+    },
+    {
+      "id": "amex-p03",
+      "network": "amex",
+      "code": "P03",
+      "name": "Credit Processed as Charge",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/p03"
+    },
+    {
+      "id": "amex-p04",
+      "network": "amex",
+      "code": "P04",
+      "name": "Charge Processed as Credit",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/p04"
+    },
+    {
+      "id": "amex-p05",
+      "network": "amex",
+      "code": "P05",
+      "name": "Incorrect Charge Amount",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Incorrect amount",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/p05"
+    },
+    {
+      "id": "amex-p07",
+      "network": "amex",
+      "code": "P07",
+      "name": "Late Submission",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/p07"
+    },
+    {
+      "id": "amex-p08",
+      "network": "amex",
+      "code": "P08",
+      "name": "Duplicate Charge",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Duplicate",
+      "stripe_reason": "duplicate",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/p08"
+    },
+    {
+      "id": "amex-p22",
+      "network": "amex",
+      "code": "P22",
+      "name": "Non-Matching Card Number",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/p22"
+    },
+    {
+      "id": "amex-p23",
+      "network": "amex",
+      "code": "P23",
+      "name": "Currency Discrepancy",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/p23"
+    },
+    {
+      "id": "amex-r03",
+      "network": "amex",
+      "code": "R03",
+      "name": "Insufficient Reply",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Inquiries and other cases",
+      "chargewarden_label": "General",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/r03"
+    },
+    {
+      "id": "amex-r13",
+      "network": "amex",
+      "code": "R13",
+      "name": "No Reply",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Inquiries and other cases",
+      "chargewarden_label": "General",
+      "stripe_reason": "general",
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://www.americanexpress.com/content/dam/amex/us/merchant/pdf/US-Disputes-Reference-Guide-Updated.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/amex/r13"
+    },
+    {
+      "id": "discover-aa",
+      "network": "discover",
+      "code": "AA",
+      "name": "Does Not Recognize",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Unrecognized",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/aa"
+    },
+    {
+      "id": "discover-ap",
+      "network": "discover",
+      "code": "AP",
+      "name": "Cancelled Recurring Transaction",
+      "family": "cancelled",
+      "family_name": "Cancelled or recurring",
+      "also_in": [],
+      "network_group": "Consumer disputes",
+      "chargewarden_label": "Subscription canceled",
+      "stripe_reason": "subscription_canceled",
+      "older_codes": [
+        "4541"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/ap"
+    },
+    {
+      "id": "discover-at",
+      "network": "discover",
+      "code": "AT",
+      "name": "Authorization Noncompliance",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": "general",
+      "older_codes": [
+        "4863"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/at"
+    },
+    {
+      "id": "discover-aw",
+      "network": "discover",
+      "code": "AW",
+      "name": "Altered Amount",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Incorrect amount",
+      "stripe_reason": "general",
+      "older_codes": [
+        "4586"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/aw"
+    },
+    {
+      "id": "discover-cd",
+      "network": "discover",
+      "code": "CD",
+      "name": "Credit/Debit Posted Incorrectly",
+      "family": "credit",
+      "family_name": "Credit not processed",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Credit not processed",
+      "stripe_reason": "general",
+      "older_codes": [
+        "4550"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/cd"
+    },
+    {
+      "id": "discover-da",
+      "network": "discover",
+      "code": "DA",
+      "name": "Declined Authorization",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/discover/da"
+    },
+    {
+      "id": "discover-dp",
+      "network": "discover",
+      "code": "DP",
+      "name": "Duplicate Processing",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Duplicate",
+      "stripe_reason": "duplicate",
+      "older_codes": [
+        "4534"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/dp"
+    },
+    {
+      "id": "discover-ex",
+      "network": "discover",
+      "code": "EX",
+      "name": "Expired Card",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/discover/ex"
+    },
+    {
+      "id": "discover-ic",
+      "network": "discover",
+      "code": "IC",
+      "name": "Illegible Sales Data",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Consumer disputes",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": null,
+      "older_codes": [
+        "4502"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/discover/ic"
+    },
+    {
+      "id": "discover-in",
+      "network": "discover",
+      "code": "IN",
+      "name": "Invalid Card Number",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [
+        "4753"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/in"
+    },
+    {
+      "id": "discover-lp",
+      "network": "discover",
+      "code": "LP",
+      "name": "Late Presentation",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Processing error",
+      "stripe_reason": "general",
+      "older_codes": [
+        "4542"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/lp"
+    },
+    {
+      "id": "discover-na",
+      "network": "discover",
+      "code": "NA",
+      "name": "No Authorization",
+      "family": "authorization",
+      "family_name": "Authorization",
+      "also_in": [],
+      "network_group": "Authorization",
+      "chargewarden_label": "Authorization",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/discover/na"
+    },
+    {
+      "id": "discover-nc",
+      "network": "discover",
+      "code": "NC",
+      "name": "Not Classified",
+      "family": "other",
+      "family_name": "Other disputes and programs",
+      "also_in": [],
+      "network_group": "Consumer disputes",
+      "chargewarden_label": "General",
+      "stripe_reason": null,
+      "older_codes": [
+        "4554"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/discover/nc"
+    },
+    {
+      "id": "discover-nf",
+      "network": "discover",
+      "code": "NF",
+      "name": "Non-Receipt of Cash from ATM",
+      "family": "not-received",
+      "family_name": "Not received",
+      "also_in": [],
+      "network_group": "Consumer disputes",
+      "chargewarden_label": "Product not received",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/nf"
+    },
+    {
+      "id": "discover-pm",
+      "network": "discover",
+      "code": "PM",
+      "name": "Paid by Other Means",
+      "family": "processing",
+      "family_name": "Duplicate and processing errors",
+      "also_in": [],
+      "network_group": "Processing errors",
+      "chargewarden_label": "Incorrect amount",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/pm"
+    },
+    {
+      "id": "discover-rg",
+      "network": "discover",
+      "code": "RG",
+      "name": "Non-Receipt of Goods or Services",
+      "family": "not-received",
+      "family_name": "Not received",
+      "also_in": [],
+      "network_group": "Consumer disputes",
+      "chargewarden_label": "Product not received",
+      "stripe_reason": "product_not_received",
+      "older_codes": [
+        "4755"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/rg"
+    },
+    {
+      "id": "discover-rm",
+      "network": "discover",
+      "code": "RM",
+      "name": "Quality Discrepancy",
+      "family": "not-as-described",
+      "family_name": "Not as described",
+      "also_in": [],
+      "network_group": "Consumer disputes",
+      "chargewarden_label": "Product unacceptable",
+      "stripe_reason": "general",
+      "older_codes": [
+        "4553"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/rm"
+    },
+    {
+      "id": "discover-rn2",
+      "network": "discover",
+      "code": "RN2",
+      "name": "Credit Not Processed",
+      "family": "credit",
+      "family_name": "Credit not processed",
+      "also_in": [],
+      "network_group": "Consumer disputes",
+      "chargewarden_label": "Credit not processed",
+      "stripe_reason": "credit_not_processed",
+      "older_codes": [
+        "8002"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/rn2"
+    },
+    {
+      "id": "discover-ua01",
+      "network": "discover",
+      "code": "UA01",
+      "name": "Fraud: Card Present Transaction",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": null,
+      "older_codes": [
+        "7001"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/ua01"
+    },
+    {
+      "id": "discover-ua02",
+      "network": "discover",
+      "code": "UA02",
+      "name": "Fraud: Card Not Present Transaction",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": "fraudulent",
+      "older_codes": [
+        "7030"
+      ],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/ua02"
+    },
+    {
+      "id": "discover-ua05",
+      "network": "discover",
+      "code": "UA05",
+      "name": "Fraud: Chip Counterfeit Transaction",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": "120 days from the transaction",
+      "time_limit_windows": [
+        {
+          "days": 120,
+          "from": "transaction"
+        }
+      ],
+      "time_limit_source": "https://merchantservices.chase.com/content/dam/chase/merchant-services/support/us/documents/chargeback-reason-code-user-guide.pdf",
+      "page": "https://chargewarden.com/tools/reason-codes/discover/ua05"
+    },
+    {
+      "id": "discover-ua06",
+      "network": "discover",
+      "code": "UA06",
+      "name": "Fraud: Chip and PIN Transaction",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/discover/ua06"
+    },
+    {
+      "id": "discover-ua10",
+      "network": "discover",
+      "code": "UA10",
+      "name": "Request Transaction Receipt (Swiped Card Transactions)",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/discover/ua10"
+    },
+    {
+      "id": "discover-ua11",
+      "network": "discover",
+      "code": "UA11",
+      "name": "Cardholder Claims Fraud (Swiped Transaction, No Signature)",
+      "family": "fraud",
+      "family_name": "Fraud",
+      "also_in": [],
+      "network_group": "Fraud",
+      "chargewarden_label": "Fraudulent",
+      "stripe_reason": null,
+      "older_codes": [],
+      "other_formats": [],
+      "status": "current",
+      "time_limit": null,
+      "time_limit_windows": null,
+      "time_limit_source": null,
+      "page": "https://chargewarden.com/tools/reason-codes/discover/ua11"
+    }
+  ]
+}

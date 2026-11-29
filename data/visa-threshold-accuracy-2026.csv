@@ -1,0 +1,45 @@
+# Visa threshold accuracy in top chargeback guides, 2026. Read 2026-11-28. https://chargewarden.com/research/visa-threshold-accuracy-2026. CC BY 4.0: credit ChargeWarden and link to the study.
+table,group,category,count,group_total
+visa_line_all,All coded pages,Current line,21,48
+visa_line_all,All coded pages,Retired program,8,48
+visa_line_all,All coded pages,Dropped plan,5,48
+visa_line_all,All coded pages,2.2% as current,1,48
+visa_line_all,All coded pages,No Visa figure,13,48
+visa_line_by_page_type,Vendor,Current line,10,21
+visa_line_by_page_type,Vendor,Retired program,2,21
+visa_line_by_page_type,Vendor,Dropped plan,3,21
+visa_line_by_page_type,Vendor,2.2% as current,1,21
+visa_line_by_page_type,Vendor,No Visa figure,5,21
+visa_line_by_page_type,Processor or payment platform,Current line,10,26
+visa_line_by_page_type,Processor or payment platform,Retired program,6,26
+visa_line_by_page_type,Processor or payment platform,Dropped plan,2,26
+visa_line_by_page_type,Processor or payment platform,2.2% as current,0,26
+visa_line_by_page_type,Processor or payment platform,No Visa figure,8,26
+visa_line_by_page_type,Publisher,Current line,1,1
+visa_line_by_page_type,Publisher,Retired program,0,1
+visa_line_by_page_type,Publisher,Dropped plan,0,1
+visa_line_by_page_type,Publisher,2.2% as current,0,1
+visa_line_by_page_type,Publisher,No Visa figure,0,1
+visa_line_by_page_type,Forum,Current line,0,0
+visa_line_by_page_type,Forum,Retired program,0,0
+visa_line_by_page_type,Forum,Dropped plan,0,0
+visa_line_by_page_type,Forum,2.2% as current,0,0
+visa_line_by_page_type,Forum,No Visa figure,0,0
+visa_line_by_date_shown,Dated 2026,Current line,13,19
+visa_line_by_date_shown,Dated 2026,Retired program,1,19
+visa_line_by_date_shown,Dated 2026,Dropped plan,3,19
+visa_line_by_date_shown,Dated 2026,2.2% as current,1,19
+visa_line_by_date_shown,Dated 2026,No Visa figure,1,19
+visa_line_by_date_shown,Dated before 2026,Current line,0,14
+visa_line_by_date_shown,Dated before 2026,Retired program,6,14
+visa_line_by_date_shown,Dated before 2026,Dropped plan,2,14
+visa_line_by_date_shown,Dated before 2026,2.2% as current,0,14
+visa_line_by_date_shown,Dated before 2026,No Visa figure,6,14
+visa_line_by_date_shown,No date shown,Current line,8,15
+visa_line_by_date_shown,No date shown,Retired program,1,15
+visa_line_by_date_shown,No date shown,Dropped plan,0,15
+visa_line_by_date_shown,No date shown,2.2% as current,0,15
+visa_line_by_date_shown,No date shown,No Visa figure,6,15
+mentions_vamp,All coded pages,Mentions VAMP,30,48
+mastercard_ecm,Pages giving a Mastercard ECM line,Correct (1.5% and 100 chargebacks),18,21
+mastercard_ecm,Pages giving a Mastercard ECM line,Wrong or incomplete,3,21

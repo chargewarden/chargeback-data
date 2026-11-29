@@ -1,0 +1,1776 @@
+{
+  "title": "Card dispute complaints to the CFPB, 2017 to 2026",
+  "page": "https://chargewarden.com/research/card-dispute-complaints-2026",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "credit": "ChargeWarden, \"Card dispute complaints to the CFPB, 2017 to 2026\". Source data: CFPB Consumer Complaint Database (public domain, CC0), and US Census Bureau Vintage 2025 population estimates.",
+  "pulled": "2026-11-28",
+  "covers": {
+    "from": "2017-04-24",
+    "to": "2026-11-27"
+  },
+  "filter": {
+    "product": [
+      "Credit card",
+      "Credit card or prepaid card"
+    ],
+    "issue": "Problem with a purchase shown on your statement"
+  },
+  "queries": [
+    {
+      "use": "All years",
+      "change": "The base query as it is",
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0&product=Credit%20card&product=Credit%20card%20or%20prepaid%20card&issue=Problem%20with%20a%20purchase%20shown%20on%20your%20statement"
+    },
+    {
+      "use": "Each year, 2017 to 2026",
+      "change": "Add date_received_min=YYYY-01-01 and date_received_max=YYYY-12-31 (the end date is inclusive)",
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0&product=Credit%20card&product=Credit%20card%20or%20prepaid%20card&issue=Problem%20with%20a%20purchase%20shown%20on%20your%20statement&date_received_min=2025-01-01&date_received_max=2025-12-31"
+    },
+    {
+      "use": "Each month, January 2025 to November 2026",
+      "change": "Add the first and last day of the month",
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0&product=Credit%20card&product=Credit%20card%20or%20prepaid%20card&issue=Problem%20with%20a%20purchase%20shown%20on%20your%20statement&date_received_min=2026-10-01&date_received_max=2026-10-31"
+    },
+    {
+      "use": "2025 to the same day as the 2026 data",
+      "change": "Add date_received_min=2025-01-01 and date_received_max=2025-11-27",
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0&product=Credit%20card&product=Credit%20card%20or%20prepaid%20card&issue=Problem%20with%20a%20purchase%20shown%20on%20your%20statement&date_received_min=2025-01-01&date_received_max=2025-11-27"
+    },
+    {
+      "use": "The newer Credit card product only",
+      "change": "Drop product=Credit card or prepaid card",
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0&product=Credit%20card&issue=Problem%20with%20a%20purchase%20shown%20on%20your%20statement"
+    },
+    {
+      "use": "Prepaid cards, for comparison",
+      "change": "Use product=Prepaid card and product=Credit card or prepaid card with issue=Problem with a purchase or transfer, one query per year",
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0&product=Prepaid%20card&product=Credit%20card%20or%20prepaid%20card&issue=Problem%20with%20a%20purchase%20or%20transfer&date_received_min=2025-01-01&date_received_max=2025-12-31"
+    }
+  ],
+  "caveats": [
+    "The CFPB says the database is not a statistical sample of consumers' experiences, so the complaints are not representative of all consumers or all disputes.",
+    "Only complaints the CFPB sends to a company are published, and only after the company responds or after 15 days, whichever comes first. Complaints the CFPB refers to other regulators, such as those about banks with less than $10 billion in assets, are not published.",
+    "The CFPB stopped publishing complaint narratives on August 14, 2026 and removed them from the database in September 2026. These counts use only the structured fields; no narrative was read.",
+    "The way complaints are recorded changed more than once: the CFPB split the product into Credit card and Prepaid card on August 24, 2023, changed its data load process in June 2026 and updated the complaint form on October 29, 2026. Read year-over-year changes with care.",
+    "2017 starts on April 24, when this issue was added to the form. 2026 runs to November 27, and recent weeks will grow as more complaints publish.",
+    "Company volume reflects how many cardholders each company has. A larger issuer will draw more complaints. Company names are as the CFPB records them.",
+    "A complaint is one cardholder's account. The CFPB does not verify it, and it says nothing about whether the merchant was right."
+  ],
+  "sources": [
+    {
+      "title": "CFPB Consumer Complaint Database",
+      "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "CFPB complaint database API documentation",
+      "url": "https://cfpb.github.io/api/ccdb/api.html",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "CFPB complaint database release notes",
+      "url": "https://cfpb.github.io/api/ccdb/release-notes.html",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "The CFPB to Cease Discretionary Publication of Complaint Narratives and Visualizations (August 14, 2026)",
+      "url": "https://www.consumerfinance.gov/about-us/newsroom/the-cfpb-to-cease-discretionary-publication-of-complaint-narratives-and-visualizations/",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "CFPB complaint form product and issue options, October 2026",
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_consumer-complaint-form-product-issue-options_2026.pdf",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "CFPB complaint form product and issue options, August 2023",
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_consumer_complaint_form_product_issue_options_August_2023_FINAL.pdf",
+      "accessed": "2026-11-28"
+    },
+    {
+      "title": "US Census Bureau, state population estimates, Vintage 2025 (NST-EST2025-ALLDATA)",
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "total": 120567,
+  "rows": [
+    {
+      "table": "year",
+      "period": "2017-04-24/2017-12-31",
+      "category": "All complaints",
+      "count": 3536
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2017-04-24/2017-12-31",
+      "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+      "count": 2438,
+      "denominator": 3536,
+      "value": 68.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2017-04-24/2017-12-31",
+      "category": "Card was charged for something you did not purchase with the card",
+      "count": 997,
+      "denominator": 3536,
+      "value": 28.2,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2017-04-24/2017-12-31",
+      "category": "Overcharged for something you did purchase with the card",
+      "count": 101,
+      "denominator": 3536,
+      "value": 2.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2017-04-24/2017-12-31",
+      "category": "Closed with explanation",
+      "count": 2599,
+      "denominator": 3536,
+      "value": 73.5,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2017-04-24/2017-12-31",
+      "category": "Closed with monetary relief",
+      "count": 723,
+      "denominator": 3536,
+      "value": 20.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2017-04-24/2017-12-31",
+      "category": "Closed with non-monetary relief",
+      "count": 210,
+      "denominator": 3536,
+      "value": 5.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2017-04-24/2017-12-31",
+      "category": "In progress",
+      "count": 0,
+      "denominator": 3536,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2017-04-24/2017-12-31",
+      "category": "Untimely response",
+      "count": 4,
+      "denominator": 3536,
+      "value": 0.1,
+      "unit": "percent"
+    },
+    {
+      "table": "year_timely_response",
+      "period": "2017-04-24/2017-12-31",
+      "category": "Timely response: yes",
+      "count": 3520,
+      "denominator": 3536,
+      "value": 99.5,
+      "unit": "percent"
+    },
+    {
+      "table": "year",
+      "period": "2018",
+      "category": "All complaints",
+      "count": 5877
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2018",
+      "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+      "count": 4020,
+      "denominator": 5877,
+      "value": 68.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2018",
+      "category": "Card was charged for something you did not purchase with the card",
+      "count": 1692,
+      "denominator": 5877,
+      "value": 28.8,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2018",
+      "category": "Overcharged for something you did purchase with the card",
+      "count": 165,
+      "denominator": 5877,
+      "value": 2.8,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2018",
+      "category": "Closed with explanation",
+      "count": 4086,
+      "denominator": 5877,
+      "value": 69.5,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2018",
+      "category": "Closed with monetary relief",
+      "count": 1317,
+      "denominator": 5877,
+      "value": 22.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2018",
+      "category": "Closed with non-monetary relief",
+      "count": 467,
+      "denominator": 5877,
+      "value": 7.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2018",
+      "category": "In progress",
+      "count": 0,
+      "denominator": 5877,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2018",
+      "category": "Untimely response",
+      "count": 7,
+      "denominator": 5877,
+      "value": 0.1,
+      "unit": "percent"
+    },
+    {
+      "table": "year_timely_response",
+      "period": "2018",
+      "category": "Timely response: yes",
+      "count": 5842,
+      "denominator": 5877,
+      "value": 99.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year",
+      "period": "2019",
+      "category": "All complaints",
+      "count": 6424
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2019",
+      "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+      "count": 4333,
+      "denominator": 6424,
+      "value": 67.5,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2019",
+      "category": "Card was charged for something you did not purchase with the card",
+      "count": 1907,
+      "denominator": 6424,
+      "value": 29.7,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2019",
+      "category": "Overcharged for something you did purchase with the card",
+      "count": 184,
+      "denominator": 6424,
+      "value": 2.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2019",
+      "category": "Closed with explanation",
+      "count": 4472,
+      "denominator": 6424,
+      "value": 69.6,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2019",
+      "category": "Closed with monetary relief",
+      "count": 1566,
+      "denominator": 6424,
+      "value": 24.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2019",
+      "category": "Closed with non-monetary relief",
+      "count": 385,
+      "denominator": 6424,
+      "value": 6,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2019",
+      "category": "In progress",
+      "count": 0,
+      "denominator": 6424,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2019",
+      "category": "Untimely response",
+      "count": 1,
+      "denominator": 6424,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_timely_response",
+      "period": "2019",
+      "category": "Timely response: yes",
+      "count": 6392,
+      "denominator": 6424,
+      "value": 99.5,
+      "unit": "percent"
+    },
+    {
+      "table": "year",
+      "period": "2020",
+      "category": "All complaints",
+      "count": 8670
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2020",
+      "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+      "count": 6206,
+      "denominator": 8670,
+      "value": 71.6,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2020",
+      "category": "Card was charged for something you did not purchase with the card",
+      "count": 2251,
+      "denominator": 8670,
+      "value": 26,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2020",
+      "category": "Overcharged for something you did purchase with the card",
+      "count": 213,
+      "denominator": 8670,
+      "value": 2.5,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2020",
+      "category": "Closed with explanation",
+      "count": 5870,
+      "denominator": 8670,
+      "value": 67.7,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2020",
+      "category": "Closed with monetary relief",
+      "count": 2334,
+      "denominator": 8670,
+      "value": 26.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2020",
+      "category": "Closed with non-monetary relief",
+      "count": 463,
+      "denominator": 8670,
+      "value": 5.3,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2020",
+      "category": "In progress",
+      "count": 0,
+      "denominator": 8670,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2020",
+      "category": "Untimely response",
+      "count": 3,
+      "denominator": 8670,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_timely_response",
+      "period": "2020",
+      "category": "Timely response: yes",
+      "count": 8614,
+      "denominator": 8670,
+      "value": 99.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year",
+      "period": "2021",
+      "category": "All complaints",
+      "count": 8272
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2021",
+      "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+      "count": 5723,
+      "denominator": 8272,
+      "value": 69.2,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2021",
+      "category": "Card was charged for something you did not purchase with the card",
+      "count": 2354,
+      "denominator": 8272,
+      "value": 28.5,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2021",
+      "category": "Overcharged for something you did purchase with the card",
+      "count": 195,
+      "denominator": 8272,
+      "value": 2.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2021",
+      "category": "Closed with explanation",
+      "count": 5520,
+      "denominator": 8272,
+      "value": 66.7,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2021",
+      "category": "Closed with monetary relief",
+      "count": 2288,
+      "denominator": 8272,
+      "value": 27.7,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2021",
+      "category": "Closed with non-monetary relief",
+      "count": 460,
+      "denominator": 8272,
+      "value": 5.6,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2021",
+      "category": "In progress",
+      "count": 0,
+      "denominator": 8272,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2021",
+      "category": "Untimely response",
+      "count": 4,
+      "denominator": 8272,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_timely_response",
+      "period": "2021",
+      "category": "Timely response: yes",
+      "count": 8114,
+      "denominator": 8272,
+      "value": 98.1,
+      "unit": "percent"
+    },
+    {
+      "table": "year",
+      "period": "2022",
+      "category": "All complaints",
+      "count": 10262
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2022",
+      "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+      "count": 6654,
+      "denominator": 10262,
+      "value": 64.8,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2022",
+      "category": "Card was charged for something you did not purchase with the card",
+      "count": 3329,
+      "denominator": 10262,
+      "value": 32.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2022",
+      "category": "Overcharged for something you did purchase with the card",
+      "count": 279,
+      "denominator": 10262,
+      "value": 2.7,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2022",
+      "category": "Closed with explanation",
+      "count": 6495,
+      "denominator": 10262,
+      "value": 63.3,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2022",
+      "category": "Closed with monetary relief",
+      "count": 3158,
+      "denominator": 10262,
+      "value": 30.8,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2022",
+      "category": "Closed with non-monetary relief",
+      "count": 608,
+      "denominator": 10262,
+      "value": 5.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2022",
+      "category": "In progress",
+      "count": 0,
+      "denominator": 10262,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2022",
+      "category": "Untimely response",
+      "count": 1,
+      "denominator": 10262,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_timely_response",
+      "period": "2022",
+      "category": "Timely response: yes",
+      "count": 10151,
+      "denominator": 10262,
+      "value": 98.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year",
+      "period": "2023",
+      "category": "All complaints",
+      "count": 12683
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2023",
+      "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+      "count": 8679,
+      "denominator": 12683,
+      "value": 68.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2023",
+      "category": "Card was charged for something you did not purchase with the card",
+      "count": 3577,
+      "denominator": 12683,
+      "value": 28.2,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2023",
+      "category": "Overcharged for something you did purchase with the card",
+      "count": 427,
+      "denominator": 12683,
+      "value": 3.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2023",
+      "category": "Closed with explanation",
+      "count": 7987,
+      "denominator": 12683,
+      "value": 63,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2023",
+      "category": "Closed with monetary relief",
+      "count": 3773,
+      "denominator": 12683,
+      "value": 29.7,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2023",
+      "category": "Closed with non-monetary relief",
+      "count": 920,
+      "denominator": 12683,
+      "value": 7.3,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2023",
+      "category": "In progress",
+      "count": 0,
+      "denominator": 12683,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2023",
+      "category": "Untimely response",
+      "count": 3,
+      "denominator": 12683,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_timely_response",
+      "period": "2023",
+      "category": "Timely response: yes",
+      "count": 12636,
+      "denominator": 12683,
+      "value": 99.6,
+      "unit": "percent"
+    },
+    {
+      "table": "year",
+      "period": "2024",
+      "category": "All complaints",
+      "count": 14595
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2024",
+      "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+      "count": 10564,
+      "denominator": 14595,
+      "value": 72.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2024",
+      "category": "Card was charged for something you did not purchase with the card",
+      "count": 3576,
+      "denominator": 14595,
+      "value": 24.5,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2024",
+      "category": "Overcharged for something you did purchase with the card",
+      "count": 455,
+      "denominator": 14595,
+      "value": 3.1,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2024",
+      "category": "Closed with explanation",
+      "count": 8794,
+      "denominator": 14595,
+      "value": 60.3,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2024",
+      "category": "Closed with monetary relief",
+      "count": 4612,
+      "denominator": 14595,
+      "value": 31.6,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2024",
+      "category": "Closed with non-monetary relief",
+      "count": 1185,
+      "denominator": 14595,
+      "value": 8.1,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2024",
+      "category": "In progress",
+      "count": 0,
+      "denominator": 14595,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2024",
+      "category": "Untimely response",
+      "count": 4,
+      "denominator": 14595,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_timely_response",
+      "period": "2024",
+      "category": "Timely response: yes",
+      "count": 14552,
+      "denominator": 14595,
+      "value": 99.7,
+      "unit": "percent"
+    },
+    {
+      "table": "year",
+      "period": "2025",
+      "category": "All complaints",
+      "count": 19810
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2025",
+      "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+      "count": 14720,
+      "denominator": 19810,
+      "value": 74.3,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2025",
+      "category": "Card was charged for something you did not purchase with the card",
+      "count": 4538,
+      "denominator": 19810,
+      "value": 22.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2025",
+      "category": "Overcharged for something you did purchase with the card",
+      "count": 552,
+      "denominator": 19810,
+      "value": 2.8,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2025",
+      "category": "Closed with explanation",
+      "count": 13200,
+      "denominator": 19810,
+      "value": 66.6,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2025",
+      "category": "Closed with monetary relief",
+      "count": 5435,
+      "denominator": 19810,
+      "value": 27.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2025",
+      "category": "Closed with non-monetary relief",
+      "count": 1159,
+      "denominator": 19810,
+      "value": 5.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2025",
+      "category": "In progress",
+      "count": 0,
+      "denominator": 19810,
+      "value": 0,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2025",
+      "category": "Untimely response",
+      "count": 16,
+      "denominator": 19810,
+      "value": 0.1,
+      "unit": "percent"
+    },
+    {
+      "table": "year_timely_response",
+      "period": "2025",
+      "category": "Timely response: yes",
+      "count": 19689,
+      "denominator": 19810,
+      "value": 99.4,
+      "unit": "percent"
+    },
+    {
+      "table": "year",
+      "period": "2026-01-01/2026-11-27",
+      "category": "All complaints",
+      "count": 30438
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2026-01-01/2026-11-27",
+      "category": "Credit card company isn't resolving a dispute about a purchase on your statement",
+      "count": 24003,
+      "denominator": 30438,
+      "value": 78.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2026-01-01/2026-11-27",
+      "category": "Card was charged for something you did not purchase with the card",
+      "count": 5753,
+      "denominator": 30438,
+      "value": 18.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_sub_issue",
+      "period": "2026-01-01/2026-11-27",
+      "category": "Overcharged for something you did purchase with the card",
+      "count": 682,
+      "denominator": 30438,
+      "value": 2.2,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2026-01-01/2026-11-27",
+      "category": "Closed with explanation",
+      "count": 20362,
+      "denominator": 30438,
+      "value": 66.9,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2026-01-01/2026-11-27",
+      "category": "Closed with monetary relief",
+      "count": 7087,
+      "denominator": 30438,
+      "value": 23.3,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2026-01-01/2026-11-27",
+      "category": "Closed with non-monetary relief",
+      "count": 973,
+      "denominator": 30438,
+      "value": 3.2,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2026-01-01/2026-11-27",
+      "category": "In progress",
+      "count": 1976,
+      "denominator": 30438,
+      "value": 6.5,
+      "unit": "percent"
+    },
+    {
+      "table": "year_company_response",
+      "period": "2026-01-01/2026-11-27",
+      "category": "Untimely response",
+      "count": 40,
+      "denominator": 30438,
+      "value": 0.1,
+      "unit": "percent"
+    },
+    {
+      "table": "year_timely_response",
+      "period": "2026-01-01/2026-11-27",
+      "category": "Timely response: yes",
+      "count": 30123,
+      "denominator": 30438,
+      "value": 99,
+      "unit": "percent"
+    },
+    {
+      "table": "month",
+      "period": "2025-01",
+      "category": "All complaints",
+      "count": 1479
+    },
+    {
+      "table": "month",
+      "period": "2025-02",
+      "category": "All complaints",
+      "count": 1296
+    },
+    {
+      "table": "month",
+      "period": "2025-03",
+      "category": "All complaints",
+      "count": 1349
+    },
+    {
+      "table": "month",
+      "period": "2025-04",
+      "category": "All complaints",
+      "count": 1394
+    },
+    {
+      "table": "month",
+      "period": "2025-05",
+      "category": "All complaints",
+      "count": 1545
+    },
+    {
+      "table": "month",
+      "period": "2025-06",
+      "category": "All complaints",
+      "count": 1586
+    },
+    {
+      "table": "month",
+      "period": "2025-07",
+      "category": "All complaints",
+      "count": 1802
+    },
+    {
+      "table": "month",
+      "period": "2025-08",
+      "category": "All complaints",
+      "count": 1652
+    },
+    {
+      "table": "month",
+      "period": "2025-09",
+      "category": "All complaints",
+      "count": 1743
+    },
+    {
+      "table": "month",
+      "period": "2025-10",
+      "category": "All complaints",
+      "count": 1689
+    },
+    {
+      "table": "month",
+      "period": "2025-11",
+      "category": "All complaints",
+      "count": 1823
+    },
+    {
+      "table": "month",
+      "period": "2025-12",
+      "category": "All complaints",
+      "count": 2452
+    },
+    {
+      "table": "month",
+      "period": "2026-01",
+      "category": "All complaints",
+      "count": 2939
+    },
+    {
+      "table": "month",
+      "period": "2026-02",
+      "category": "All complaints",
+      "count": 2426
+    },
+    {
+      "table": "month",
+      "period": "2026-03",
+      "category": "All complaints",
+      "count": 2838
+    },
+    {
+      "table": "month",
+      "period": "2026-04",
+      "category": "All complaints",
+      "count": 2884
+    },
+    {
+      "table": "month",
+      "period": "2026-05",
+      "category": "All complaints",
+      "count": 2681
+    },
+    {
+      "table": "month",
+      "period": "2026-06",
+      "category": "All complaints",
+      "count": 2607
+    },
+    {
+      "table": "month",
+      "period": "2026-07",
+      "category": "All complaints",
+      "count": 2696
+    },
+    {
+      "table": "month",
+      "period": "2026-08",
+      "category": "All complaints",
+      "count": 2868
+    },
+    {
+      "table": "month",
+      "period": "2026-09",
+      "category": "All complaints",
+      "count": 3039
+    },
+    {
+      "table": "month",
+      "period": "2026-10",
+      "category": "All complaints",
+      "count": 3503
+    },
+    {
+      "table": "month",
+      "period": "2026-11-01/2026-11-27",
+      "category": "All complaints",
+      "count": 1957
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2025",
+      "category": "CITIBANK, N.A.",
+      "count": 2926,
+      "denominator": 19810,
+      "value": 14.8,
+      "unit": "percent"
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2026-01-01/2026-11-27",
+      "category": "CITIBANK, N.A.",
+      "count": 4690
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2025",
+      "category": "CAPITAL ONE FINANCIAL CORPORATION",
+      "count": 2173,
+      "denominator": 19810,
+      "value": 11,
+      "unit": "percent"
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2026-01-01/2026-11-27",
+      "category": "CAPITAL ONE FINANCIAL CORPORATION",
+      "count": 4390
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2025",
+      "category": "JPMORGAN CHASE & CO.",
+      "count": 1780,
+      "denominator": 19810,
+      "value": 9,
+      "unit": "percent"
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2026-01-01/2026-11-27",
+      "category": "JPMORGAN CHASE & CO.",
+      "count": 2348
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2025",
+      "category": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+      "count": 1623,
+      "denominator": 19810,
+      "value": 8.2,
+      "unit": "percent"
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2026-01-01/2026-11-27",
+      "category": "BANK OF AMERICA, NATIONAL ASSOCIATION",
+      "count": 2895
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2025",
+      "category": "SYNCHRONY FINANCIAL",
+      "count": 1453,
+      "denominator": 19810,
+      "value": 7.3,
+      "unit": "percent"
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2026-01-01/2026-11-27",
+      "category": "SYNCHRONY FINANCIAL",
+      "count": 2371
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2025",
+      "category": "AMERICAN EXPRESS COMPANY",
+      "count": 1270,
+      "denominator": 19810,
+      "value": 6.4,
+      "unit": "percent"
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2026-01-01/2026-11-27",
+      "category": "AMERICAN EXPRESS COMPANY",
+      "count": 2021
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2025",
+      "category": "GOLDMAN SACHS BANK USA",
+      "count": 1219,
+      "denominator": 19810,
+      "value": 6.2,
+      "unit": "percent"
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2026-01-01/2026-11-27",
+      "category": "GOLDMAN SACHS BANK USA",
+      "count": 2023
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2025",
+      "category": "DISCOVER BANK",
+      "count": 1041,
+      "denominator": 19810,
+      "value": 5.3,
+      "unit": "percent"
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2026-01-01/2026-11-27",
+      "category": "DISCOVER BANK",
+      "count": 403
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2025",
+      "category": "WELLS FARGO & COMPANY",
+      "count": 960,
+      "denominator": 19810,
+      "value": 4.8,
+      "unit": "percent"
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2026-01-01/2026-11-27",
+      "category": "WELLS FARGO & COMPANY",
+      "count": 1298
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2025",
+      "category": "BARCLAYS BANK DELAWARE",
+      "count": 757,
+      "denominator": 19810,
+      "value": 3.8,
+      "unit": "percent"
+    },
+    {
+      "table": "company_top10_2025",
+      "period": "2026-01-01/2026-11-27",
+      "category": "BARCLAYS BANK DELAWARE",
+      "count": 987
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "District of Columbia",
+      "count": 76,
+      "denominator": 693645,
+      "value": 10.96,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Nevada",
+      "count": 325,
+      "denominator": 3282188,
+      "value": 9.9,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "New York",
+      "count": 1802,
+      "denominator": 20002427,
+      "value": 9.01,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "New Jersey",
+      "count": 854,
+      "denominator": 9548215,
+      "value": 8.94,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Florida",
+      "count": 1966,
+      "denominator": 23462518,
+      "value": 8.38,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "California",
+      "count": 3223,
+      "denominator": 39355309,
+      "value": 8.19,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Delaware",
+      "count": 76,
+      "denominator": 1059952,
+      "value": 7.17,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Connecticut",
+      "count": 263,
+      "denominator": 3688496,
+      "value": 7.13,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Rhode Island",
+      "count": 75,
+      "denominator": 1114521,
+      "value": 6.73,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Maryland",
+      "count": 417,
+      "denominator": 6265347,
+      "value": 6.66,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Virginia",
+      "count": 574,
+      "denominator": 8880107,
+      "value": 6.46,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Illinois",
+      "count": 819,
+      "denominator": 12719141,
+      "value": 6.44,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "New Hampshire",
+      "count": 91,
+      "denominator": 1415342,
+      "value": 6.43,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Georgia",
+      "count": 701,
+      "denominator": 11302748,
+      "value": 6.2,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Massachusetts",
+      "count": 431,
+      "denominator": 7154084,
+      "value": 6.02,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Washington",
+      "count": 459,
+      "denominator": 8001020,
+      "value": 5.74,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Colorado",
+      "count": 334,
+      "denominator": 6012561,
+      "value": 5.56,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "North Carolina",
+      "count": 596,
+      "denominator": 11197968,
+      "value": 5.32,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Arizona",
+      "count": 381,
+      "denominator": 7623818,
+      "value": 5,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Texas",
+      "count": 1580,
+      "denominator": 31709821,
+      "value": 4.98,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Oregon",
+      "count": 205,
+      "denominator": 4273586,
+      "value": 4.8,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Hawaii",
+      "count": 65,
+      "denominator": 1432820,
+      "value": 4.54,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Pennsylvania",
+      "count": 592,
+      "denominator": 13059432,
+      "value": 4.53,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Michigan",
+      "count": 424,
+      "denominator": 10127884,
+      "value": 4.19,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Utah",
+      "count": 145,
+      "denominator": 3538904,
+      "value": 4.1,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Ohio",
+      "count": 486,
+      "denominator": 11900510,
+      "value": 4.08,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Maine",
+      "count": 57,
+      "denominator": 1414874,
+      "value": 4.03,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Tennessee",
+      "count": 293,
+      "denominator": 7315076,
+      "value": 4.01,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Minnesota",
+      "count": 231,
+      "denominator": 5830405,
+      "value": 3.96,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "South Carolina",
+      "count": 217,
+      "denominator": 5570274,
+      "value": 3.9,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Missouri",
+      "count": 244,
+      "denominator": 6270541,
+      "value": 3.89,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "New Mexico",
+      "count": 79,
+      "denominator": 2125498,
+      "value": 3.72,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Alabama",
+      "count": 190,
+      "denominator": 5193088,
+      "value": 3.66,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Indiana",
+      "count": 244,
+      "denominator": 6973333,
+      "value": 3.5,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Alaska",
+      "count": 25,
+      "denominator": 737270,
+      "value": 3.39,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Wisconsin",
+      "count": 195,
+      "denominator": 5972787,
+      "value": 3.26,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Idaho",
+      "count": 66,
+      "denominator": 2029733,
+      "value": 3.25,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Kansas",
+      "count": 91,
+      "denominator": 2977220,
+      "value": 3.06,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Louisiana",
+      "count": 135,
+      "denominator": 4618189,
+      "value": 2.92,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "South Dakota",
+      "count": 26,
+      "denominator": 935094,
+      "value": 2.78,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Mississippi",
+      "count": 81,
+      "denominator": 2954160,
+      "value": 2.74,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Montana",
+      "count": 31,
+      "denominator": 1144694,
+      "value": 2.71,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Kentucky",
+      "count": 124,
+      "denominator": 4606864,
+      "value": 2.69,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Vermont",
+      "count": 17,
+      "denominator": 644663,
+      "value": 2.64,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Iowa",
+      "count": 85,
+      "denominator": 3238387,
+      "value": 2.62,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Oklahoma",
+      "count": 105,
+      "denominator": 4123288,
+      "value": 2.55,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Wyoming",
+      "count": 14,
+      "denominator": 588753,
+      "value": 2.38,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Nebraska",
+      "count": 47,
+      "denominator": 2018006,
+      "value": 2.33,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "West Virginia",
+      "count": 38,
+      "denominator": 1766147,
+      "value": 2.15,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "Arkansas",
+      "count": 64,
+      "denominator": 3114791,
+      "value": 2.05,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "state_per_capita_2025",
+      "period": "2025",
+      "category": "North Dakota",
+      "count": 15,
+      "denominator": 799358,
+      "value": 1.88,
+      "unit": "per 100,000 residents"
+    },
+    {
+      "table": "prepaid_year",
+      "period": "2017-04-24/2017-12-31",
+      "category": "Problem with a purchase or transfer",
+      "count": 320
+    },
+    {
+      "table": "prepaid_year",
+      "period": "2018",
+      "category": "Problem with a purchase or transfer",
+      "count": 485
+    },
+    {
+      "table": "prepaid_year",
+      "period": "2019",
+      "category": "Problem with a purchase or transfer",
+      "count": 700
+    },
+    {
+      "table": "prepaid_year",
+      "period": "2020",
+      "category": "Problem with a purchase or transfer",
+      "count": 1291
+    },
+    {
+      "table": "prepaid_year",
+      "period": "2021",
+      "category": "Problem with a purchase or transfer",
+      "count": 1326
+    },
+    {
+      "table": "prepaid_year",
+      "period": "2022",
+      "category": "Problem with a purchase or transfer",
+      "count": 1207
+    },
+    {
+      "table": "prepaid_year",
+      "period": "2023",
+      "category": "Problem with a purchase or transfer",
+      "count": 1469
+    },
+    {
+      "table": "prepaid_year",
+      "period": "2024",
+      "category": "Problem with a purchase or transfer",
+      "count": 1560
+    },
+    {
+      "table": "prepaid_year",
+      "period": "2025",
+      "category": "Problem with a purchase or transfer",
+      "count": 1832
+    },
+    {
+      "table": "prepaid_year",
+      "period": "2026-01-01/2026-11-27",
+      "category": "Problem with a purchase or transfer",
+      "count": 2244
+    }
+  ]
+}
