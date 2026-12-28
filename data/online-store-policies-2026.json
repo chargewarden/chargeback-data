@@ -1,0 +1,182 @@
+{
+  "title": "Online store policy statistics, 2026",
+  "url": "https://chargewarden.com/research/online-store-policies-2026",
+  "publisher": "ChargeWarden",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "published": "2026-12-16",
+  "read_on": "2026-12-16",
+  "funnel": {
+    "visited": 32440,
+    "unresolved": 4537,
+    "failed": 7691,
+    "notStore": 18807,
+    "notReadable": 253,
+    "candidates": 1152,
+    "noFooter": 27,
+    "notShop": 119,
+    "shops": 1006,
+    "blocked": 82
+  },
+  "stores": 924,
+  "rows": [
+    {
+      "item": "refund_timing",
+      "left_out": "don't say how long a refund takes",
+      "stores": 924,
+      "stores_missing": 393,
+      "percent_missing": 42.5,
+      "margin_points": 3.2,
+      "shopify_stores": 697,
+      "shopify_missing": 270,
+      "other_stores": 227,
+      "other_missing": 123,
+      "audit_agreed": 53,
+      "audit_stores": 60
+    },
+    {
+      "item": "cancelling",
+      "left_out": "say nothing about cancelling or changing an order",
+      "stores": 924,
+      "stores_missing": 271,
+      "percent_missing": 29.3,
+      "margin_points": 2.9,
+      "shopify_stores": 697,
+      "shopify_missing": 192,
+      "other_stores": 227,
+      "other_missing": 79,
+      "audit_agreed": 39,
+      "audit_stores": 45
+    },
+    {
+      "item": "address",
+      "left_out": "show no mailing address",
+      "stores": 924,
+      "stores_missing": 214,
+      "percent_missing": 23.2,
+      "margin_points": 2.7,
+      "shopify_stores": 697,
+      "shopify_missing": 160,
+      "other_stores": 227,
+      "other_missing": 54,
+      "audit_agreed": 36,
+      "audit_stores": 45
+    },
+    {
+      "item": "delivery_time",
+      "left_out": "don't say when orders ship or arrive",
+      "stores": 924,
+      "stores_missing": 106,
+      "percent_missing": 11.5,
+      "margin_points": 2.1,
+      "shopify_stores": 697,
+      "shopify_missing": 66,
+      "other_stores": 227,
+      "other_missing": 40,
+      "audit_agreed": 43,
+      "audit_stores": 45
+    },
+    {
+      "item": "return_deadline",
+      "left_out": "don't say how long customers have to return something",
+      "stores": 924,
+      "stores_missing": 92,
+      "percent_missing": 10,
+      "margin_points": 1.9,
+      "shopify_stores": 697,
+      "shopify_missing": 50,
+      "other_stores": 227,
+      "other_missing": 42,
+      "audit_agreed": 41,
+      "audit_stores": 45
+    },
+    {
+      "item": "refund_policy_link",
+      "left_out": "have no refund or return policy linked from the home page",
+      "stores": 924,
+      "stores_missing": 62,
+      "percent_missing": 6.7,
+      "margin_points": 1.6,
+      "shopify_stores": 697,
+      "shopify_missing": 49,
+      "other_stores": 227,
+      "other_missing": 13,
+      "audit_agreed": 42,
+      "audit_stores": 45
+    },
+    {
+      "item": "contact",
+      "left_out": "show no email address or phone number",
+      "stores": 924,
+      "stores_missing": 12,
+      "percent_missing": 1.3,
+      "margin_points": 0.7,
+      "shopify_stores": 697,
+      "shopify_missing": 4,
+      "other_stores": 227,
+      "other_missing": 8,
+      "audit_agreed": 44,
+      "audit_stores": 45
+    }
+  ],
+  "stores_by_items_found": [
+    {
+      "found": 0,
+      "stores": 1
+    },
+    {
+      "found": 1,
+      "stores": 6
+    },
+    {
+      "found": 2,
+      "stores": 10
+    },
+    {
+      "found": 3,
+      "stores": 35
+    },
+    {
+      "found": 4,
+      "stores": 83
+    },
+    {
+      "found": 5,
+      "stores": 184
+    },
+    {
+      "found": 6,
+      "stores": 300
+    },
+    {
+      "found": 7,
+      "stores": 305
+    }
+  ],
+  "limits": [
+    "Only text the store's server sends was read. Chat windows, images, pop-ups, checkout, and answers a script loads later were not, so some items counted as missing are there for a shopper to find.",
+    "Up to eight pages were read per store. An answer on a product page or a second help article would be missed.",
+    "The stores are English-language ones from a list of the one million most visited sites. Smaller stores and other languages may differ.",
+    "Stores whose pages can be read without running scripts are over-represented, which may be one reason three in four run on Shopify. That is not Shopify's share of all stores.",
+    "Leaving something out is not the same as breaking a card rule, and this study did not measure chargebacks. It can't say how many disputes any gap causes."
+  ],
+  "sources": [
+    {
+      "title": "Tranco top sites list 5QVVN, November 17 to December 16, 2026",
+      "url": "https://tranco-list.eu/list/5QVVN/1000000",
+      "accessed": "2026-12-16",
+      "use": "The one million sites the sample was drawn from. Le Pochat et al., NDSS 2019, doi.org/10.14722/ndss.2019.23386"
+    },
+    {
+      "title": "Visa Core Rules and Visa Product and Service Rules, October 2026",
+      "url": "https://usa.visa.com/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+      "accessed": "2026-12-16",
+      "use": "Section 5.8.4.1, what a store's website must show"
+    },
+    {
+      "title": "Visa Dispute Management Guide for Merchants, October 2026",
+      "url": "https://corporate.visa.com/content/dam/VCOM/global/support-legal/documents/merchants-dispute-management-guidelines.pdf",
+      "accessed": "2026-12-16",
+      "use": "Pages 90 to 93: contact details, return policies and expected delivery dates"
+    }
+  ]
+}
