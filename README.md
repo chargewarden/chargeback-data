@@ -1,6 +1,8 @@
 # Chargeback data
 
-Open datasets on US card disputes, kept by [ChargeWarden](https://chargewarden.com). Each file or its study page names the sources. Free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[ChargeWarden](https://chargewarden.com) is chargeback prevention and dispute software for online stores, in early access. It is a web app at chargewarden.com, not a plugin you install.
+
+This repository holds our open datasets on US card disputes. Each file or its study page names the sources. Free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 | File | What it holds | Rows | Read on | Study |
 |---|---|---|---|---|
